@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dynamic Movie List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+    details {
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      padding: 12px 15px;
+      border-radius: 6px;
+      background-color: #f7f7f7;
+    }
+    summary {
+      font-weight: bold;
+      font-size: 1.2em;
+      cursor: pointer;
+      outline: none;
+      margin-bottom: 8px;
+      list-style: none; /* remove default marker */
+    }
+    summary::marker {
+      content: ""; /* hide default marker */
+    }
+    summary::before {
+      content: "▶ ";
+      display: inline-block;
+      margin-right: 8px;
+      transition: transform 0.2s;
+    }
+    details[open] summary::before {
+      transform: rotate(90deg);
+    }
+    .movie-info {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+    .movie-info img {
+      width: 150px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .movie-details p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Popular Movies</h1>
+
+<details>
+  <summary>Bahubali 2 (2017)</summary>
+  <div class="movie-info">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.vB6H7g542PIx5TUp9IlnGAHaEK?pid=Api&P=0&h=180" alt="Bahubali 2 Poster" />
+    <div class="movie-details">
+      <p><strong>Actor:</strong> Prabhas</p>
+      <p><strong>Actress:</strong> Anushka Shetty</p>
+      <p><strong>Director:</strong> S.S. Rajamouli</p>
+      <p><strong>Description:</strong> The conclusion of the epic saga of Baahubali, as the truth about the past unfolds.</p>
+    </div>
+  </div>
+</details>
+
+<details>
+  <summary>Maharshi (2019)</summary>
+  <div class="movie-info">
+    <img src="https://static.moviecrow.com/gallery/20180809/145950-maharihi.jpg" alt="Maharshi Poster" />
+    <div class="movie-details">
+      <p><strong>Actor:</strong> Mahesh Babu</p>
+      <p><strong>Actress:</strong> Pooja Hegde</p>
+      <p><strong>Director:</strong> Vamshi Paidipally</p>
+      <p><strong>Description:</strong> The journey of a successful young man who reconnects with his roots and takes up farming.</p>
+    </div>
+  </div>
+</details>
+
+<details>
+  <summary>Janata Garage (2016)</summary>
+  <div class="movie-info">
+    <img src="https://files.prokerala.com/movies/pics/800/new-release-poster-ntr-and-samantha-61217.jpg" alt="Janata Garage Poster" />
+    <div class="movie-details">
+      <p><strong>Actor:</strong> Jr. NTR</p>
+      <p><strong>Actress:</strong> Samantha Akkineni</p>
+      <p><strong>Director:</strong> Koratala Siva</p>
+      <p><strong>Description:</strong> Story of a garage that doubles as a vigilante group fighting corruption.</p>
+    </div>
+  </div>
+</details>
+
+<details>
+  <summary>Saaho (2019)</summary>
+  <div class="movie-info">
+    <img src="https://rukminim1.flixcart.com/image/850/1000/kckud8w0/movie/d/h/f/2019-dvd-t-series-hindi-saaho-2019-original-imaftnmfb94kfzcx.jpeg?q=90" alt="Sahoo Poster" />
+    <div class="movie-details">
+      <p><strong>Actor:</strong> Prabhas</p>
+      <p><strong>Actress:</strong> Shraddha Kapoor</p>
+      <p><strong>Director:</strong> Sujeeth</p>
+      <p><strong>Description:</strong> An undercover cop seeks to bring down crime syndicates and uncover hidden secrets.</p>
+    </div>
+  </div>
+</details>
+
+<details>
+  <summary>Salaar (2023)</summary>
+  <div class="movie-info">
+    <img src="https://imgeng.jagran.com/images/2023/dec/SALAAR%20release%20date1702739527694.jpg" alt="Saalar Poster" />
+    <div class="movie-details">
+      <p><strong>Actor:</strong> Prabhas</p>
+      <p><strong>Actress:</strong> Keerthy Suresh</p>
+      <p><strong>Director:</strong> Prashanth Neel</p>
+      <p><strong>Description:</strong> An action thriller with intense drama and gripping sequences.</p>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>
